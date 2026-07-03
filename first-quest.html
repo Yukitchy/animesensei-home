@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan: First Quest — A First-Timer's Guide by Anime Sensei</title>
+<meta name="description" content="Everything first-time visitors to Japan need: pre-flight checklist, packing list, souvenir spots, Tokyo routes and etiquette — by a local Tokyo tour guide.">
+<style>
+  :root{
+    --bg:#0F1226;
+    --bg2:#141936;
+    --panel:#1A2040;
+    --panel2:#222950;
+    --text:#F2EFE4;
+    --muted:#9AA3C7;
+    --gold:#F2B63C;
+    --gold-dim:rgba(242,182,60,.5);
+    --gold-faint:rgba(242,182,60,.16);
+    --red:#E5484D;
+    --green:#4CC38A;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--sans);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--gold);text-decoration-thickness:1px;text-underline-offset:3px}
+  a:focus-visible,button:focus-visible,input:focus-visible+label{outline:2px solid var(--gold);outline-offset:3px}
+
+  /* ---------- nav ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(15,18,38,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--gold-faint);
+  }
+  .nav-inner{
+    display:flex;gap:4px;align-items:center;
+    max-width:1000px;margin:0 auto;padding:10px 16px;
+    overflow-x:auto;scrollbar-width:none;
+  }
+  .nav-inner::-webkit-scrollbar{display:none}
+  .nav-brand{
+    font-family:var(--mono);font-size:11px;letter-spacing:.14em;
+    color:var(--gold);white-space:nowrap;margin-right:12px;
+    text-transform:uppercase;text-decoration:none;
+  }
+  .nav-link{
+    font-family:var(--mono);font-size:11px;letter-spacing:.08em;
+    color:var(--muted);text-decoration:none;white-space:nowrap;
+    padding:6px 10px;border-radius:4px;text-transform:uppercase;
+  }
+  .nav-link:hover{color:var(--text)}
+  .nav-link.active{color:var(--bg);background:var(--gold)}
+
+  /* ---------- hero ---------- */
+  header{
+    position:relative;overflow:hidden;
+    min-height:88svh;
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
+    text-align:center;padding:64px 20px 80px;
+    background:
+      radial-gradient(1px 1px at 12% 22%, rgba(242,239,228,.9) 50%, transparent 51%),
+      radial-gradient(1px 1px at 78% 14%, rgba(242,239,228,.7) 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 55% 8%,  rgba(242,182,60,.9) 50%, transparent 51%),
+      radial-gradient(1px 1px at 32% 64%, rgba(242,239,228,.55) 50%, transparent 51%),
+      radial-gradient(1px 1px at 88% 52%, rgba(242,239,228,.7) 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 8% 82%,  rgba(242,239,228,.6) 50%, transparent 51%),
+      radial-gradient(1px 1px at 66% 78%, rgba(242,182,60,.8) 50%, transparent 51%),
+      radial-gradient(1px 1px at 44% 38%, rgba(242,239,228,.5) 50%, transparent 51%),
+      linear-gradient(180deg,#0A0D1F 0%,var(--bg) 70%,#131840 100%);
+  }
+  .hero-eyebrow{
+    font-family:var(--mono);font-size:12px;letter-spacing:.28em;
+    color:var(--gold);text-transform:uppercase;margin-bottom:20px;
+  }
+  h1{
+    font-size:clamp(44px,11vw,104px);
+    font-weight:800;letter-spacing:-.03em;line-height:.95;
+    text-wrap:balance;text-transform:uppercase;
+  }
+  h1 .thin{display:block;font-size:.32em;font-weight:600;letter-spacing:.3em;color:var(--muted);margin-bottom:14px}
+  .hero-sub{
+    max-width:520px;margin:26px auto 0;color:var(--muted);font-size:17px;text-wrap:balance;
+  }
+  .hero-sub strong{color:var(--text);font-weight:600}
+  .hero-stats{
+    display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;
+    font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  }
+  .hero-stats span{
+    border:1px solid var(--gold-faint);border-radius:999px;
+    padding:6px 14px;color:var(--muted);
+  }
+  .press-start{
+    display:inline-block;margin-top:44px;
+    font-family:var(--mono);font-size:15px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--bg);background:var(--gold);text-decoration:none;
+    padding:16px 34px;border-radius:4px;font-weight:700;
+    box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--gold-dim);
+  }
+  .press-start:hover{transform:translateY(-1px)}
+  .blink{animation:blink 1.4s steps(1) infinite}
+  @keyframes blink{50%{opacity:.25}}
+
+  /* ---------- sections ---------- */
+  main{max-width:1000px;margin:0 auto;padding:0 16px 40px}
+  section{padding:72px 0 8px;scroll-margin-top:56px}
+  .quest-tag{
+    font-family:var(--mono);font-size:12px;letter-spacing:.24em;
+    color:var(--gold);text-transform:uppercase;
+  }
+  h2{
+    font-size:clamp(30px,6vw,46px);font-weight:800;letter-spacing:-.02em;
+    text-transform:uppercase;line-height:1.05;margin:8px 0 10px;text-wrap:balance;
+  }
+  .lede{color:var(--muted);max-width:640px;font-size:16.5px;margin-bottom:32px}
+  .lede strong{color:var(--text)}
+
+  /* JRPG dialog panel */
+  .panel{
+    background:var(--panel);
+    border:2px solid var(--gold-dim);border-radius:8px;
+    box-shadow:inset 0 0 0 3px var(--bg),inset 0 0 0 4px var(--gold-faint);
+    padding:22px 20px;
+  }
+
+  /* ---------- checklist ---------- */
+  .xp-wrap{position:sticky;top:52px;z-index:10;margin-bottom:20px}
+  .xp-panel{
+    background:var(--bg2);border:2px solid var(--gold-dim);border-radius:8px;
+    box-shadow:inset 0 0 0 3px var(--bg),inset 0 0 0 4px var(--gold-faint);
+    padding:14px 18px;
+  }
+  .xp-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+  .xp-level{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+  .xp-count{font-family:var(--mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .xp-bar{height:10px;background:var(--bg);border-radius:99px;overflow:hidden;border:1px solid var(--gold-faint)}
+  .xp-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--gold),#F7D070);transition:width .4s ease}
+
+  .check-list{display:flex;flex-direction:column;gap:12px;list-style:none}
+  .check-item{
+    background:var(--panel);border:1px solid rgba(154,163,199,.22);border-radius:8px;
+  }
+  .check-item input{position:absolute;opacity:0;pointer-events:none}
+  .check-item label{
+    display:grid;grid-template-columns:28px 1fr;gap:14px;
+    padding:16px 18px;cursor:pointer;
+  }
+  .check-box{
+    width:24px;height:24px;margin-top:2px;border-radius:4px;
+    border:2px solid var(--gold-dim);background:var(--bg);
+    display:flex;align-items:center;justify-content:center;
+    font-size:15px;color:var(--bg);font-weight:800;flex-shrink:0;
+  }
+  .check-item input:checked~label .check-box,
+  .check-item input:checked+label .check-box{background:var(--gold);border-color:var(--gold)}
+  .check-item input:checked+label .check-title{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--gold-dim)}
+  .check-title{display:block;font-weight:700;font-size:16px}
+  .check-title .must{
+    display:inline-block;
+    font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--red);
+    border:1px solid var(--red);border-radius:3px;padding:1px 6px;margin-left:8px;
+    vertical-align:2px;text-transform:uppercase;white-space:nowrap;
+  }
+  .check-desc{display:block;color:var(--muted);font-size:14.5px;margin-top:4px}
+  .check-desc a{color:var(--gold)}
+
+  /* ---------- item grid (inventory / loot) ---------- */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+  .card{
+    background:var(--panel);border:1px solid rgba(154,163,199,.22);border-radius:8px;
+    padding:18px;display:flex;flex-direction:column;gap:6px;
+  }
+  .card h3{font-size:16.5px;font-weight:700;letter-spacing:-.01em}
+  .card p{color:var(--muted);font-size:14.5px}
+  .card .slot{
+    font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--gold);
+    text-transform:uppercase;
+  }
+
+  /* sub-headers inside sections */
+  .sub-head{
+    display:flex;align-items:center;gap:14px;margin:44px 0 18px;
+  }
+  .sub-head h3{
+    font-size:13px;font-family:var(--mono);letter-spacing:.2em;
+    text-transform:uppercase;color:var(--text);white-space:nowrap;font-weight:600;
+  }
+  .sub-head::after{content:"";height:1px;background:var(--gold-faint);flex:1}
+
+  /* ---------- routes ---------- */
+  .route{margin-bottom:14px}
+  .route-name{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+  .route-name h4{font-size:17px;font-weight:800;letter-spacing:-.01em}
+  .route-name span{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+  .route ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .route ol li{
+    background:var(--bg2);border:1px solid rgba(154,163,199,.25);border-radius:4px;
+    padding:5px 11px;font-size:13.5px;color:var(--text);white-space:nowrap;
+  }
+  .route ol li.leg{background:none;border:none;color:var(--gold);padding:0 2px;font-family:var(--mono)}
+  .route p{color:var(--muted);font-size:14px;margin-top:6px}
+
+  /* etiquette + survival */
+  .rule-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .rule-list li{display:grid;grid-template-columns:auto 1fr;gap:12px;font-size:15px}
+  .rule-list .ico{width:26px;text-align:center}
+  .rule-list b{color:var(--text)}
+  .rule-list span.rest{color:var(--muted)}
+
+  .survival{border-color:var(--red)}
+  .survival .quest-tag{color:var(--red)}
+  .survival dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px;font-size:14.5px}
+  .survival dt{font-family:var(--mono);color:var(--text);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .survival dd{color:var(--muted)}
+
+  /* ---------- tour section ---------- */
+  .party{
+    background:linear-gradient(180deg,var(--panel) 0%,var(--panel2) 100%);
+    border:2px solid var(--gold);border-radius:10px;
+    box-shadow:inset 0 0 0 3px var(--bg),inset 0 0 0 4px var(--gold-dim),0 12px 48px rgba(242,182,60,.08);
+    padding:36px 28px;text-align:center;
+  }
+  .party h2{margin-bottom:14px}
+  .party .lede{margin:0 auto 8px;text-align:center}
+  .party-points{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:22px 0 26px;
+  }
+  .party-points span{
+    font-size:13.5px;border:1px solid var(--gold-faint);border-radius:999px;
+    padding:6px 14px;color:var(--text);background:var(--bg2);
+  }
+  .cta{
+    display:inline-block;background:var(--gold);color:var(--bg);
+    font-weight:800;font-size:16px;letter-spacing:.02em;text-decoration:none;
+    padding:16px 34px;border-radius:6px;
+  }
+  .cta:hover{transform:translateY(-1px)}
+  .party small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
+
+  footer{
+    text-align:center;color:var(--muted);font-size:13px;
+    padding:56px 20px 72px;border-top:1px solid var(--gold-faint);margin-top:72px;
+  }
+  footer a{color:var(--gold)}
+  .foot-mono{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px;color:var(--gold)}
+
+  /* ---------- pixel art ---------- */
+  .px{display:inline-block;line-height:0}
+  .px svg{display:block}
+  .hero-scene{display:flex;align-items:flex-end;justify-content:center;gap:16px;margin-bottom:36px}
+  .q-ico{display:block;margin-bottom:14px}
+  .c-ico{display:block;margin-bottom:8px}
+  .party-sprites{display:flex;justify-content:center;align-items:flex-end;gap:16px;margin-bottom:20px}
+
+  .hp{display:flex;gap:3px;align-items:center}
+  .xp-left{display:flex;gap:10px;align-items:center}
+  .invader-row{display:flex;gap:26px;justify-content:center;margin-top:42px;opacity:.55}
+  .invader-row .px{animation:bob 1.6s steps(2) infinite}
+  .invader-row .px:nth-child(2){animation-delay:.35s}
+  .invader-row .px:nth-child(3){animation-delay:.7s}
+  @keyframes bob{50%{transform:translateY(4px)}}
+  .sub-head .px{flex-shrink:0}
+
+  /* ---------- accordion ---------- */
+  .acc{margin-bottom:12px;border:1px solid rgba(154,163,199,.22);border-radius:8px;background:var(--panel);overflow:hidden}
+  .acc[open]{border-color:var(--gold-dim)}
+  .acc>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:15px 16px}
+  .acc>summary::-webkit-details-marker{display:none}
+  .acc>summary:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+  .acc>summary:hover .acc-title{color:var(--gold)}
+  .acc-head{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+  .acc-title{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--text);line-height:1.3}
+  .acc-sub{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.04em}
+  .acc-chev{flex-shrink:0;color:var(--gold);font-size:15px;transition:transform .2s ease;margin-left:8px}
+  .acc[open] .acc-chev{transform:rotate(90deg)}
+  .acc-body{padding:2px 14px 16px}
+  .acc-body .grid{margin-top:0}
+  .acc.route .acc-body ol{margin-top:2px}
+  .timeline{list-style:none;display:flex;flex-direction:column;margin-top:2px}
+  .route ol.timeline li{display:grid;grid-template-columns:74px 1fr;gap:14px;padding:11px 0;align-items:start;background:none;border:none;border-radius:0;white-space:normal}
+  .route ol.timeline li+li{border-top:1px solid rgba(154,163,199,.14)}
+  .t-time{font-family:var(--mono);font-size:11px;letter-spacing:.03em;color:var(--gold);text-transform:uppercase;padding-top:3px;line-height:1.4}
+  .t-act{font-size:14.5px;color:var(--text);line-height:1.5;min-width:0;overflow-wrap:anywhere}
+  .t-act b{font-weight:700}
+  .t-act a{color:var(--gold)}
+  /* route mini-map (sugoroku strip) */
+  .rm{display:flex;align-items:flex-start;gap:0;overflow-x:auto;padding:8px 2px 12px;margin-bottom:10px;scrollbar-width:thin}
+  .rm::-webkit-scrollbar{height:5px}
+  .rm::-webkit-scrollbar-thumb{background:var(--gold-faint);border-radius:9px}
+  .rm-stop{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:66px;flex-shrink:0;text-align:center}
+  .rm-ico{height:30px;display:flex;align-items:center;justify-content:center}
+  .rm-stop small{font-family:var(--mono);font-size:10px;letter-spacing:.02em;color:var(--text);line-height:1.25}
+  .rm-leg{flex-shrink:0;height:4px;width:24px;margin-top:20px;border-radius:2px;background:var(--rm-line,var(--gold))}
+  .rm-cta{display:inline-block;margin-bottom:14px;font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--gold);text-decoration:none;border:1px solid var(--gold-dim);border-radius:5px;padding:9px 14px;text-transform:uppercase}
+  .rm-cta:hover{background:var(--gold);color:var(--bg)}
+  .rm-map{width:100%;height:300px;border:0;border-radius:8px;margin-bottom:12px;background:var(--bg2);display:block}
+
+  /* ---------- tour cards ---------- */
+  .tour-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:26px 0 12px;text-align:left}
+  .tour-card{background:var(--bg2);border:1px solid rgba(154,163,199,.25);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+  .tour-card.featured{border:2px solid var(--gold);box-shadow:0 0 24px rgba(242,182,60,.15)}
+  .tour-thumb{position:relative;display:flex;align-items:center;justify-content:center;height:112px;background:linear-gradient(180deg,#141936 0%,#1E2450 100%)}
+  .badge{position:absolute;top:8px;left:8px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;background:var(--gold);color:var(--bg);border-radius:3px;padding:2px 8px;text-transform:uppercase;font-weight:700}
+  .tour-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .tour-body h3{font-size:16px;line-height:1.3}
+  .tour-host{font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+  .tour-body p{color:var(--muted);font-size:13.5px}
+  .tour-link{margin-top:auto;display:block;font-weight:700;font-size:14px;color:var(--gold);text-decoration:none;border:1px solid var(--gold-dim);border-radius:5px;padding:8px 12px;text-align:center}
+  .tour-link:hover{background:var(--gold);color:var(--bg)}
+  .tour-card.featured .tour-link{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+  .tour-link.soon{opacity:.55;border-style:dashed;cursor:default}
+  .tour-link.soon:hover{background:none;color:var(--gold)}
+
+  .map-link{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--gold);text-decoration:none;text-transform:uppercase;border-bottom:1px dashed var(--gold-dim);padding-bottom:1px}
+  .map-link:hover{border-bottom-style:solid}
+  .card .map-link{margin-top:auto;padding-top:8px;align-self:flex-start}
+
+  @media (max-width:600px){
+    section{padding-top:56px}
+    .party{padding:28px 18px}
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Guide sections">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top">⛩ First Quest</a>
+    <a class="nav-link" href="#prep">01 Prep</a>
+    <a class="nav-link" href="#pack">02 Pack</a>
+    <a class="nav-link" href="#loot">03 Loot</a>
+    <a class="nav-link" href="#explore">04 Explore</a>
+    <a class="nav-link" href="#party">05 Tours</a>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="hero-scene" aria-hidden="true">
+    <span class="px" data-px="cloud" data-s="4" style="margin-bottom:70px"></span>
+    <span class="px" data-px="torii" data-s="6"></span>
+    <span class="px" data-px="fuji" data-s="5.5"></span>
+    <span class="px" data-px="sun" data-s="4.5" style="margin-bottom:56px"></span>
+  </div>
+  <p class="hero-eyebrow">Anime Sensei's Player's Guide</p>
+  <h1><span class="thin">First trip to</span>Japan:<br>First Quest</h1>
+  <p class="hero-sub">Everything my tour guests ask me before landing — in one scroll.
+  Written by <strong>Yuki</strong>, a Tokyo tour guide, Japanese teacher, and full-time anime nerd.</p>
+  <div class="hero-stats">
+    <span>5 quests</span><span>~15 min read</span><span>checklist saves itself</span>
+  </div>
+  <a class="press-start" href="#prep"><span class="blink">▸</span>&nbsp;Press Start</a>
+  <div class="invader-row" aria-hidden="true">
+    <span class="px" data-px="invader" data-s="2"></span>
+    <span class="px" data-px="invader" data-s="2"></span>
+    <span class="px" data-px="invader" data-s="2"></span>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ QUEST 01 ============ -->
+<section id="prep">
+  <span class="px q-ico" data-px="plane" data-s="3.5" aria-hidden="true"></span>
+  <p class="quest-tag">Quest 01 · 2–4 weeks before you fly</p>
+  <h2>Before You Fly</h2>
+  <p class="lede">Do these at home and you'll walk out of the airport like it's New Game+.
+  Your progress is saved on this device — check things off as you go.</p>
+
+  <div class="xp-wrap">
+    <div class="xp-panel">
+      <div class="xp-row">
+        <span class="xp-left"><span class="hp" aria-hidden="true"><span class="px" data-px="heart" data-s="1.5"></span><span class="px" data-px="heart" data-s="1.5"></span><span class="px" data-px="heart" data-s="1.5"></span></span><span class="xp-level" id="xpLevel">Lv.1 Tourist</span></span>
+        <span class="xp-count" id="xpCount">0 / 9 complete</span>
+      </div>
+      <div class="xp-bar"><div class="xp-fill" id="xpFill"></div></div>
+    </div>
+  </div>
+
+  <ul class="check-list" id="checkList">
+    <li class="check-item">
+      <input type="checkbox" id="c1"><label for="c1">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Check your passport &amp; visa rules <span class="must">Must</span></span>
+        <span class="check-desc">Six months of passport validity is the safe zone. Citizens of ~70 countries (US, UK, EU, AU, CA…) get 90 days visa-free — confirm your country on Japan's MOFA website.</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c2"><label for="c2">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Register on Visit Japan Web <span class="must">Must</span></span>
+        <span class="check-desc">Fill in immigration &amp; customs online at <a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener">vjw.digital.go.jp</a>. Since 2024 it&#39;s <b>one single QR code</b> — screenshot it before you land. At Haneda, Narita &amp; Kansai you can scan it at a <b>Joint Kiosk</b> that clears immigration and customs in one step.</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c3"><label for="c3">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Sort your internet: get an eSIM</span>
+        <span class="check-desc">Buy and install before you fly (Ubigi, Airalo, and similar work great in Japan). Test it at home. You'll need maps and translation from minute one — airport Wi-Fi won't carry you. Install <b>Google Maps</b> and <b>Google Translate</b> before you go (Translate's camera reads menus and signs live).</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c4"><label for="c4">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Add a Suica card to your phone</span>
+        <span class="check-desc">iPhone: Wallet → “+” → Transit Card → Suica. Top up with your credit card, then tap onto every train, bus, vending machine and konbini. Android users: grab a physical Welcome Suica at the airport instead.</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c5"><label for="c5">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Book the big stuff NOW</span>
+        <span class="check-desc">teamLab, Shibuya Sky, the Ghibli Museum and famous restaurants sell out weeks ahead. Ghibli tickets drop monthly and vanish in minutes — set an alarm.</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c6"><label for="c6">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Make a cash plan</span>
+        <span class="check-desc">Cards work in most places now, but small restaurants, shrines, and gacha machines run on cash. 7-Eleven ATMs take foreign cards. ¥20,000–30,000 in your pocket feels comfortable.</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c7"><label for="c7">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Tell your bank you're traveling</span>
+        <span class="check-desc">Enable overseas transactions before you leave. A frozen card in a cash-only ramen shop is a boss fight you don't want.</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c8"><label for="c8">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Get travel insurance</span>
+        <span class="check-desc">Japanese hospitals are excellent — and not free for visitors. One clinic visit can cost more than the policy.</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c9"><label for="c9">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Learn the five magic words</span>
+        <span class="check-desc"><b>Sumimasen</b> (excuse me / sorry — the most useful word in Japan), <b>Arigatou gozaimasu</b> (thank you), <b>Konnichiwa</b> (hello), <b>Kore kudasai</b> (this one, please), <b>Daijoubu desu</b> (I'm fine / no thanks). That's 80% of tourist Japanese.</span></span>
+      </label>
+    </li>
+    <li class="check-item">
+      <input type="checkbox" id="c10"><label for="c10">
+        <span class="check-box">✓</span>
+        <span><span class="check-title">Check the season &amp; pack for it</span>
+        <span class="check-desc">Japan swings hard: humid 35°C summers, crisp autumns, cold snowy winters, spring pollen. Look up your exact dates and pack layers — the weather decides half your day.</span></span>
+      </label>
+    </li>
+  </ul>
+</section>
+
+<!-- ============ QUEST 02 ============ -->
+<section id="pack">
+  <span class="px q-ico" data-px="backpack" data-s="3.5" aria-hidden="true"></span>
+  <p class="quest-tag">Quest 02 · Inventory</p>
+  <h2>Pack These</h2>
+  <p class="lede">Japan sells everything, so pack light — but these items earn their slot
+  in your bag from day one.</p>
+
+  <details class="acc" open>
+    <summary><span class="px" data-px="shoe" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Everyday carry</span><span class="acc-sub">4 items</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <div class="grid">
+    <div class="card"><span class="px c-ico" data-px="coinpurse" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 01</span><h3>Coin purse</h3>
+      <p>Japan will bury you in ¥1 and ¥10 coins. A tiny zip pouch keeps them from becoming pocket gravel.</p></div>
+    <div class="card"><span class="px c-ico" data-px="towel" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 02</span><h3>Small hand towel</h3>
+      <p>Many restrooms have no paper towels or dryers. Locals all carry one — you'll see.</p></div>
+    <div class="card"><span class="px c-ico" data-px="shoe" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 03</span><h3>Your comfiest shoes</h3>
+      <p>20,000 steps a day is a normal Tokyo day. Break them in before the trip, not during.</p></div>
+    <div class="card"><span class="px c-ico" data-px="trashbag" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 04</span><h3>A small bag for trash</h3>
+      <p>Public trash cans are famously rare. Carry your trash until you find a konbini bin — it's what everyone does.</p></div>
+      </div>
+    </div>
+  </details>
+  <details class="acc">
+    <summary><span class="px" data-px="plug" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Tech &amp; power</span><span class="acc-sub">2 items</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <div class="grid">
+    <div class="card"><span class="px c-ico" data-px="plug" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 05</span><h3>Power adapter (Type A)</h3>
+      <p>Japan uses flat two-prong plugs at 100V. US plugs mostly fit as-is; UK/EU/AU travelers need an adapter. Phones and laptops handle the voltage fine.</p></div>
+    <div class="card"><span class="px c-ico" data-px="battery" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 06</span><h3>Portable battery</h3>
+      <p>Maps, translation, photos, train apps — your phone works overtime here.</p></div>
+      </div>
+    </div>
+  </details>
+  <details class="acc">
+    <summary><span class="px" data-px="passport" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Documents &amp; health</span><span class="acc-sub">2 items</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <div class="grid">
+    <div class="card"><span class="px c-ico" data-px="passport" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 07</span><h3>Passport — on you, always</h3>
+      <p>Visitors are required to carry it by law, and you'll need it for tax-free shopping anyway.</p></div>
+    <div class="card"><span class="px c-ico" data-px="meds" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 08</span><h3>Meds in original packaging</h3>
+      <p>Some common medicines (pseudoephedrine cold meds, ADHD meds) are restricted in Japan. Check the rules for yours before flying.</p></div>
+      </div>
+    </div>
+  </details>
+  <details class="acc">
+    <summary><span class="px" data-px="bottle" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Personal &amp; extras</span><span class="acc-sub">2 items</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <div class="grid">
+    <div class="card"><span class="px c-ico" data-px="bottle" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 09</span><h3>Your must-have toiletries</h3>
+      <p>Japanese deodorant is famously mild, and sizes run small. Bring what you can't live without.</p></div>
+    <div class="card"><span class="px c-ico" data-px="suitcase" data-s="2.5" aria-hidden="true"></span><span class="slot">Slot 10</span><h3>Empty suitcase space</h3>
+      <p>Trust me: Quest 03 is real. A packable duffel bag as a second checked bag has saved many of my guests.</p></div>
+      </div>
+    </div>
+  </details>
+</section>
+
+<!-- ============ QUEST 03 ============ -->
+<section id="loot">
+  <span class="px q-ico" data-px="chest" data-s="3.5" aria-hidden="true"></span>
+  <p class="quest-tag">Quest 03 · Loot &amp; Souvenirs</p>
+  <h2>Where the Good Stuff Drops</h2>
+  <p class="lede">You don't need fancy department stores. Japan's best souvenirs come from
+  discount chains, 100-yen shops, and convenience stores — plus Akihabara if you're one of us.</p>
+
+  <details class="acc" open>
+    <summary><span class="px" data-px="maneki" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Shops worth your time</span><span class="acc-sub">6 spots</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <div class="grid">
+    <div class="card"><span class="px c-ico" data-px="store" data-s="2.5" aria-hidden="true"></span><h3>Don Quijote (“Donki”)</h3>
+      <p>A chaotic mega discount store: snacks, cosmetics, gadgets, ridiculous gifts. Tax-free counters, open late. One visit covers half your souvenir list.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Don+Quijote&amp;hl=en" target="_blank" rel="noopener">📍 Find nearest ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="coin100" data-s="2.5" aria-hidden="true"></span><h3>Daiso / Seria / 3COINS</h3>
+      <p>100–300 yen shops with absurdly good quality. Chopsticks, stationery, bento gear, ceramics — gifts that look 10× their price.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Daiso&amp;hl=en" target="_blank" rel="noopener">📍 Find nearest ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="onigiri" data-s="2.5" aria-hidden="true"></span><h3>Konbini (7-Eleven, Lawson, FamilyMart)</h3>
+      <p>Snack-tasting headquarters. Limited-edition KitKats, seasonal sweets, famous egg sandwiches. Go daily. Everyone does.</p></div>
+    <div class="card"><span class="px c-ico" data-px="lantern" data-s="2.5" aria-hidden="true"></span><h3>Ameyoko Market (Ueno)</h3>
+      <p>Post-war street market energy: snacks, tea, sneakers, bargains. Great for grazing your way through an afternoon.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ameyoko+Shopping+Street%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="pen" data-s="2.5" aria-hidden="true"></span><h3>Loft / Hands</h3>
+      <p>Japan's stationery and lifestyle wonderlands. The pen floor alone ruins other countries' pens for you forever.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Loft&amp;hl=en" target="_blank" rel="noopener">📍 Find nearest ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="controller" data-s="2.5" aria-hidden="true"></span><h3>Akihabara (my home turf)</h3>
+      <p><b>Mandarake</b> &amp; <b>Surugaya</b> for second-hand figures and manga at real prices, <b>Animate</b> for new releases, <b>Radio Kaikan</b> for ten floors of hobby shops, <b>Super Potato</b> for retro games. Gacha halls everywhere.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Akihabara%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+      </div>
+    </div>
+  </details>
+
+  <details class="acc">
+    <summary><span class="px" data-px="star" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Souvenirs that always land</span><span class="acc-sub">6 gifts</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <div class="grid">
+    <div class="card"><span class="px c-ico" data-px="kitkat" data-s="2.5" aria-hidden="true"></span><h3>Regional KitKat flavors</h3><p>Matcha, strawberry cheesecake, sake… collect them like trading cards.</p></div>
+    <div class="card"><span class="px c-ico" data-px="giftbox" data-s="2.5" aria-hidden="true"></span><h3>Tokyo Banana &amp; friends</h3><p>The classic airport box-sweet. Safe, loved, and shareable at any office.</p></div>
+    <div class="card"><span class="px c-ico" data-px="pen" data-s="2.5" aria-hidden="true"></span><h3>Japanese stationery</h3><p>A ¥200 pen that writes better than anything back home. Buy ten.</p></div>
+    <div class="card"><span class="px c-ico" data-px="tenugui" data-s="2.5" aria-hidden="true"></span><h3>Tenugui &amp; furoshiki cloths</h3><p>Beautiful printed cotton — wall art, wrapping, and a flat souvenir that never breaks.</p></div>
+    <div class="card"><span class="px c-ico" data-px="gacha" data-s="2.5" aria-hidden="true"></span><h3>Gacha capsules</h3><p>The best ¥300–500 gifts on Earth. Tiny, weird, wonderful, and the hunt is half the fun.</p></div>
+    <div class="card"><span class="px c-ico" data-px="candy" data-s="2.5" aria-hidden="true"></span><h3>A konbini candy haul</h3><p>One big bag of assorted Japanese candy = coworker diplomacy solved.</p></div>
+      </div>
+    </div>
+  </details>
+
+  <div class="sub-head"><span class="px" data-px="coin" data-s="2" aria-hidden="true"></span><h3>Tax-free 101</h3></div>
+  <div class="panel">
+    <p>Spend <b>¥5,000+ (before tax) in one store, same day</b> and show your <b>passport</b>. Look for “Tax-Free” signs — Donki, Bic Camera and big drugstores all do it.</p>
+    <p style="margin-top:10px"><b>Traveling before Nov 1, 2026:</b> <span style="color:var(--muted)">the 10% consumption tax simply comes off at the register.</span></p>
+    <p style="margin-top:6px"><b>Traveling from Nov 1, 2026:</b> <span style="color:var(--muted)">you pay the full price in-store, then claim the 10% back at the airport before you fly home. Keep your receipts and depart within 90 days. Staff walk you through it either way.</span></p>
+  </div>
+</section>
+
+<!-- ============ QUEST 04 ============ -->
+<section id="explore">
+  <span class="px q-ico" data-px="map" data-s="3.5" aria-hidden="true"></span>
+  <p class="quest-tag">Quest 04 · World Map</p>
+  <h2>Explore Tokyo &amp; Beyond</h2>
+  <p class="lede">You can't clear all of Tokyo in one trip — don't try. Pick areas, not attractions,
+  and let each neighborhood be the event.</p>
+
+  <div class="sub-head"><span class="px" data-px="sword" data-s="2" aria-hidden="true"></span><h3>Main story · Tokyo areas</h3></div>
+  <div class="grid">
+    <div class="card"><span class="px c-ico" data-px="lantern" data-s="2.5" aria-hidden="true"></span><h3>Asakusa</h3><p>Senso-ji temple, Nakamise street snacks, old-Tokyo alleys. Go before 9am for the calm version, or at night for lit-up serenity.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Senso-ji%2C+Asakusa%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="controller" data-s="2.5" aria-hidden="true"></span><h3>Akihabara</h3><p>Anime, retro games, gacha, maid cafes, electronics. Overwhelming solo — legendary with a guide (see Quest 05 👀).</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Akihabara+Electric+Town%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="building" data-s="2.5" aria-hidden="true"></span><h3>Shibuya</h3><p>The Scramble Crossing, Hachiko, Shibuya Sky at sunset (book ahead!), endless food in the backstreets.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shibuya+Scramble+Crossing%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="neon" data-s="2.5" aria-hidden="true"></span><h3>Shinjuku</h3><p>Neon canyons, the Godzilla head, Omoide Yokocho's tiny yakitori bars, Golden Gai at night. Tokyo at maximum volume.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shinjuku%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="torii" data-s="2.5" aria-hidden="true"></span><h3>Harajuku &amp; Meiji Shrine</h3><p>A forest shrine and Takeshita Street's crepe-fueled chaos, five minutes apart. The whiplash is the point.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Meiji+Jingu%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="panda" data-s="2.5" aria-hidden="true"></span><h3>Ueno</h3><p>Museums, a huge park, the zoo, and Ameyoko market below. Pairs perfectly with Asakusa or Akihabara.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ueno+Park%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="orb" data-s="2.5" aria-hidden="true"></span><h3>teamLab Planets</h3><p>Barefoot, knee-deep-in-water digital art. The photos are real. Book weeks ahead.</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=teamLab+Planets+TOKYO&amp;hl=en" target="_blank" rel="noopener">📍 Open in Maps ▸</a></div>
+    <div class="card"><span class="px c-ico" data-px="coffee" data-s="2.5" aria-hidden="true"></span><h3>Shimokitazawa / Nakameguro</h3><p>Vintage shops, coffee, canal walks. Where Tokyo goes to exhale — great for your “slow day.”</p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Shimokitazawa%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Shimokita ▸</a> <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Nakameguro%2C+Tokyo&amp;hl=en" target="_blank" rel="noopener">📍 Nakameguro ▸</a></div>
+  </div>
+
+  <div class="sub-head"><span class="px" data-px="slime" data-s="2" aria-hidden="true"></span><h3>Sample routes</h3></div>
+  <details class="acc route" open>
+    <summary><span class="px" data-px="plane" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Arrival Day · The day you land</span><span class="acc-sub">half-day · jet-lagged · take it easy</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <ol class="timeline">
+        <li><span class="t-time">Land</span><span class="t-act"><b>Set up at the airport.</b> Clear immigration with your Visit Japan Web QR, pull cash from a 7-Bank ATM, switch on your eSIM and tap your Suica onto the train — while you still have airport wifi.</span></li>
+        <li><span class="t-time">To the city</span><span class="t-act"><b>Head straight to your area.</b> The Narita/Haneda express train or the Airport Limousine bus drops you near most hotels.</span></li>
+        <li><span class="t-time">Bags</span><span class="t-act"><b>Drop your luggage first.</b> Too early to check in? Leave bags at the hotel front desk, use a station coin locker, or send them ahead with same-day luggage forwarding. Never drag a suitcase around town.</span></li>
+        <li><span class="t-time">Lunch</span><span class="t-act"><b>Easy first meal, close by.</b> Conveyor-belt sushi, a ramen shop, or a konbini feast near your hotel. You're jet-lagged — don't wander far.</span></li>
+        <li><span class="t-time">Explore</span><span class="t-act"><b>One gentle sight, not a full day.</b> A nearby shrine, a park, or your first konbini snack crawl. Save the big hitters for tomorrow.</span></li>
+        <li><span class="t-time">Rest</span><span class="t-act"><b>Eat early, sleep early.</b> Beat the jet lag tonight so Day 1 hits at full power.</span></li>
+      </ol>
+      <p>Landing in the afternoon or evening? Just do the last three: drop your bags, an easy dinner nearby, and an early night.</p>
+    </div>
+  </details>
+  <details class="acc route">
+    <summary><span class="px" data-px="lantern" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Day 1 · Classic Tokyo</span><span class="acc-sub">old town → nerd town</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <iframe class="rm-map" src="https://maps.google.com/maps?saddr=Senso-ji+Temple,Asakusa,Tokyo&amp;daddr=Ameyoko,Ueno,Tokyo+to:Akihabara+Station,Tokyo&amp;output=embed&amp;hl=en" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Day 1 route map"></iframe>
+      <a class="rm-cta" href="https://www.google.com/maps/dir/?api=1&amp;origin=Senso-ji+Temple%2C+Asakusa%2C+Tokyo&amp;waypoints=Ameyoko%2C+Ueno%2C+Tokyo&amp;destination=Akihabara+Station%2C+Tokyo&amp;travelmode=transit&amp;hl=en" target="_blank" rel="noopener">📍 Open this route in Google Maps ▸</a>
+      <ol class="timeline">
+        <li><span class="t-time">8:30</span><span class="t-act"><b>Asakusa.</b> Senso-ji temple &amp; Nakamise street before 9am, while it's calm and cool.</span></li>
+        <li><span class="t-time">11:00</span><span class="t-act"><b>Walk to Ueno.</b> One stop on the Ginza line (or a stroll). Graze your way through Ameyoko market for lunch.</span></li>
+        <li><span class="t-time">2:00 PM</span><span class="t-act"><b>Akihabara.</b> One more stop over. Figures, retro games and gacha halls — my home turf.</span></li>
+        <li><span class="t-time">Evening</span><span class="t-act"><b>Dinner in Akiba</b> and one last gacha before you crash.</span></li>
+      </ol>
+      <p>Almost a straight line on the Ginza line. Temples to neon in one day — the full Tokyo gradient.</p>
+    </div>
+  </details>
+  <details class="acc route">
+    <summary><span class="px" data-px="neon" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Day 2 · Neon &amp; Pop</span><span class="acc-sub">calm morning → loud night</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <iframe class="rm-map" src="https://maps.google.com/maps?saddr=Meiji+Jingu,Tokyo&amp;daddr=Takeshita+Street,Harajuku,Tokyo+to:Shibuya+Sky,Tokyo+to:Shinjuku+Station,Tokyo&amp;output=embed&amp;hl=en" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Day 2 route map"></iframe>
+      <a class="rm-cta" href="https://www.google.com/maps/dir/?api=1&amp;origin=Meiji+Jingu%2C+Tokyo&amp;waypoints=Takeshita+Street%2C+Harajuku%2C+Tokyo%7CShibuya+Sky%2C+Tokyo&amp;destination=Shinjuku+Station%2C+Tokyo&amp;travelmode=transit&amp;hl=en" target="_blank" rel="noopener">📍 Open this route in Google Maps ▸</a>
+      <ol class="timeline">
+        <li><span class="t-time">9:00</span><span class="t-act"><b>Meiji Shrine.</b> Start in a quiet forest right in the middle of the city.</span></li>
+        <li><span class="t-time">11:00</span><span class="t-act"><b>Harajuku.</b> Takeshita Street crepes and technicolor chaos, five minutes away.</span></li>
+        <li><span class="t-time">1:00 PM</span><span class="t-act"><b>Shibuya.</b> The Scramble Crossing, Hachiko, and food in the backstreets.</span></li>
+        <li><span class="t-time">Sunset</span><span class="t-act"><b>Shibuya Sky.</b> Book ahead — it's the best light of the day.</span></li>
+        <li><span class="t-time">Night</span><span class="t-act"><b>Shinjuku.</b> Omoide Yokocho's tiny bars and Golden Gai. Tokyo at maximum volume.</span></li>
+      </ol>
+      <p>All on the JR Yamanote line. Start quiet, end in the neon — pace yourself.</p>
+    </div>
+  </details>
+  <details class="acc route">
+    <summary><span class="px" data-px="map" data-s="2" aria-hidden="true"></span><span class="acc-head"><span class="acc-title">Day trips · Side quests</span><span class="acc-sub">60–120 min from Tokyo</span></span><span class="acc-chev" aria-hidden="true">▸</span></summary>
+    <div class="acc-body">
+      <ol>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Kamakura%2C+Japan&amp;hl=en" target="_blank" rel="noopener">Kamakura</a> — Great Buddha + beach</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Hakone%2C+Japan&amp;hl=en" target="_blank" rel="noopener">Hakone</a> — onsen + Mt. Fuji views</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Nikko%2C+Tochigi%2C+Japan&amp;hl=en" target="_blank" rel="noopener">Nikko</a> — mountain shrines + waterfalls</li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Yokohama%2C+Japan&amp;hl=en" target="_blank" rel="noopener">Yokohama</a> — Chinatown + harbor</li>
+    </ol>
+      <p>Pick one, not three. A day trip eats more energy than it looks — keep the evening free.</p>
+    </div>
+  </details>
+
+  <div class="sub-head"><span class="px" data-px="exclaim" data-s="2" aria-hidden="true"></span><h3>Level up your manners</h3></div>
+  <div class="panel">
+    <ul class="rule-list">
+      <li><span class="ico">🚇</span><span><b>Trains are quiet.</b> <span class="rest">No phone calls; keep chats low. It's nap-and-scroll territory.</span></span></li>
+      <li><span class="ico">🛗</span><span><b>Escalators: stand left in Tokyo.</b> <span class="rest">(Right side in Osaka — yes, really.)</span></span></li>
+      <li><span class="ico">💴</span><span><b>Put money in the little tray,</b> <span class="rest">not in the cashier's hand. Both hands for anything given to you is extra polite.</span></span></li>
+      <li><span class="ico">🍜</span><span><b>No tipping. Really.</b> <span class="rest">It can even cause confusion. Say “gochisousama deshita” instead — that's the tip.</span></span></li>
+      <li><span class="ico">🥾</span><span><b>Shoes off when the floor steps up</b> <span class="rest">or turns to tatami — ryokan, temples, some restaurants and fitting rooms.</span></span></li>
+      <li><span class="ico">🚶</span><span><b>Don't eat while walking</b> <span class="rest">in crowded areas. Stand by the stall, finish, then move — trash bag from Quest 02 ready.</span></span></li>
+      <li><span class="ico">🚏</span><span><b>Queue on the platform markings.</b> <span class="rest">The line forms exactly where the doors open. It's beautiful.</span></span></li>
+      <li><span class="ico">🚬</span><span><b>No smoking while walking.</b> <span class="rest">Street smoking is banned in most city wards — use the marked smoking rooms, or step into a cafe.</span></span></li>
+    </ul>
+  </div>
+
+  <div class="sub-head"><span class="px" data-px="potion" data-s="2" aria-hidden="true"></span><h3>Survival log</h3></div>
+  <div class="panel survival">
+    <dl>
+      <dt>110</dt><dd>Police (emergencies)</dd>
+      <dt>119</dt><dd>Ambulance &amp; fire — operators can arrange English support</dd>
+      <dt>050-3816-2787</dt><dd>JNTO 24h visitor hotline — English help for anything, anytime</dd>
+      <dt>Earthquake?</dt><dd>Most are small — stay calm. If it's strong, get under a sturdy table, away from windows. Your phone may blast an early-warning alarm; that's normal, not a malfunction</dd>
+      <dt>Tap water</dt><dd>Safe to drink everywhere</dd>
+      <dt>Lost something?</dt><dd>It's probably at the nearest station office or police box (kōban) — Japan returns things</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ QUEST 05 ============ -->
+<section id="party">
+  <div class="party">
+    <div class="party-sprites" aria-hidden="true">
+      <span class="px" data-px="sensei" data-s="5"></span>
+      <span class="px" data-px="claw" data-s="5" style="margin-bottom:2px"></span>
+      <span class="px" data-px="guest" data-s="5"></span>
+    </div>
+    <p class="quest-tag">Quest 05 · Final Quest</p>
+    <h2>Join a Tour</h2>
+    <p class="lede">I'm <strong style="color:var(--text)">Yuki</strong> — Tokyo tour guide, Japanese teacher, podcaster,
+    and a professional-grade crane game nerd. I run small-group anime &amp; gaming tours in Akihabara,
+    my home turf, for guests from all over the world.</p>
+    <div class="tour-grid" id="tourGrid"></div>
+    <small>Yoshi, Akiko and Seiji are guide friends I trust with my own guests — tell them Yuki sent you!</small>
+    <small>Questions before your trip? Ask me anything when you book — pre-trip advice is part of the tour.</small>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p class="foot-mono">⛩ Thanks for playing</p>
+  <p>Made with <span class="px" data-px="heart" data-s="1.6" style="vertical-align:-3px" aria-hidden="true"></span> in Tokyo by <a href="https://animesenseijp.com" target="_blank" rel="noopener">Anime Sensei (Yuki)</a><br>
+  Add this page to your phone's home screen — it works offline once loaded.</p>
+</footer>
+
+<script>
+// ---- pixel art renderer ----
+var PAL={R:'#E5484D',r:'#B23539',G:'#F2B63C',g:'#C08A1E',W:'#F2EFE4',w:'#B9B4A2',
+         B:'#7A87B8',b:'#59648F',M:'#9AA3C7',K:'#262D55',S:'#F0C39A',H:'#3A2E2A',
+         D:'#8A5A2B',d:'#6B4320',E:'#4CC38A',L:'#5B8DEF'};
+var PX={
+torii:['RRRRRRRRRRRRRRRR','.RRRRRRRRRRRRRR.','..RR...RR...RR..','..RR...RR...RR..','RRRRRRRRRRRRRRRR','..RR........RR..','..RR........RR..','..RR........RR..','..RR........RR..','..rr........rr..'],
+fuji:['........WW........','.......WWWW.......','......WWWWWW......','.....WWBWWBWW.....','....BBWBWWBWBB....','...BBBBBBBBBBBB...','..BBBBBBBBBBBBBB..','.BBBBBBBBBBBBBBBB.','BBBBBBBBBBBBBBBBBB'],
+sun:['..RRRR..','.RRRRRR.','RRRRRRRR','RRRRRRRR','RRRRRRRR','RRRRRRRR','.RRRRRR.','..RRRR..'],
+cloud:['..WWWWW.....','.WWWWWWWWW..','WWWWWWWWWWWW'],
+plane:['.......WW.......','.......WW.......','......WGGW......','......WWWW......','..WWWWWWWWWWWW..','WWWWWWWWWWWWWWWW','WWWWWWWWWWWWWWWW','WW....WWWW....WW','......WWWW......','......WWWW......','.....WWWWWW.....','...WWWWWWWWWW...','...WW..WW..WW...'],
+backpack:['....DDDDDD....','...DD....DD...','...D......D...','..DDDDDDDDDD..','.DDDDDDDDDDDD.','.DDDDDDDDDDDD.','.DDDDDDDDDDDD.','.DDdGGGGGGdDD.','.DDdGGGGGGdDD.','.DDdGGggGGdDD.','.DDdGGGGGGdDD.','..DDDDDDDDDD..','...dddddddd...'],
+chest:['.GGGGGGGGGGGGGG.','GDDDDDDDDDDDDDDG','GDDDDDDDDDDDDDDG','GGGGGGGGGGGGGGGG','GDDDDDGGGGDDDDDG','GDDDDDGKKGDDDDDG','GDDDDDGGGGDDDDDG','GDDDDDDDDDDDDDDG','.GGGGGGGGGGGGGG.'],
+map:['WWWWWwWWWWwWWWWW','WWWWWwWWWWwWWWWW','WLLWWwWWWWwWWWWW','WWWLLwWWWWwWWWWW','WWWWLwLLWWwWWWWW','WWWWWwWLLWwWWWWW','WWWWWwWWWLwLLWWW','WWWWWwWWWWwRWWRW','WWWWWwWWWWwWRRWW','WWWWWwWWWWwWRRWW','WWWWWwWWWWwRWWRW'],
+sensei:['..HHHHHH......','.HHHHHHHH.....','.HSSSSSSH..wRR','.HSKSSKSH..wRR','..SSSSSS...w..','..GGGGGG...w..','.GGGGGGGG..w..','.GGGGGGGGSSw..','.GGGGGGGG.....','..KKKKKK......','..KK..KK......','..KK..KK......','..ww..ww......'],
+guest:['..DDDDDD..','.DDDDDDDD.','.DSSSSSSD.','.DSKSSKSD.','..SSSSSS..','..LLLLLL..','.LdLLLLdL.','SLdLLLLdLS','.LdLLLLdL.','..KKKKKK..','..KK..KK..','..KK..KK..','..ww..ww..'],
+coinpurse:['....gggg....','...gg..gg...','....gGGg....','...GGGGGG...','..GGGGGGGG..','.GGGGGGGGGG.','.GGGGGGGGGG.','.GGGGGGGGGG.','..GgGGGGgG..','...gggggg...'],
+towel:['WWWWWWWWWWWW','WWWWWWWWWWWW','LLLLLLLLLLLL','WWWWWWWWWWWW','WWWWWWWWWWWW','WWWWWWWWWWWW','LLLLLLLLLLLL','WWWWWWWWWWWW','wwwwwwwwwwww'],
+shoe:['...WWW........','..WWWWW.......','..WWWWWW......','.WWWWWWWWWWW..','.WWLWWLWWWWWW.','WWWWWWWWWWWWWW','RRRRRRRRRRRRRR','wwwwwwwwwwwwww'],
+plug:['...W....W...','...W....W...','...W....W...','..MMMMMMMM..','.MMMMMMMMMM.','.MMMMMMMMMM.','.MMMMMMMMMM.','..MMMMMMMM..','.....MM.....','.....MM.....','.....MM.....','......MM....'],
+trashbag:['...ww.ww....','....wwww....','.....WW.....','....WWWW....','...WWWWWW...','..WWWWWWWW..','..WWWWWWWW..','.WWWWWWWWWW.','.WWWWWWWWWW.','.WWWwWWwWWW.','..WWWWWWWW..','...wwwwww...'],
+meds:['..RRRRWWWW..','.RRRRRWWWWW.','.RRRRRWWWWW.','..RRRRWWWW..','............','....EE......','...EEEE.....','....EE......'],
+passport:['.rrrrrrrrrr.','.rrrrrrrrrr.','.rrrrrrrrrr.','.rrrrGGrrrr.','.rrrGGGGrrr.','.rrrGGGGrrr.','.rrrrGGrrrr.','.rrrrrrrrrr.','.rrwwwwwwrr.','.rrrrrrrrrr.','.rrrrrrrrrr.','.rrrrrrrrrr.'],
+battery:['....WWWW....','..EEEEEEEE..','..EEEEWWEE..','..EEEWWEEE..','..EEWWWWEE..','..EEEEWWEE..','..EEEWWEEE..','..EEWWEEEE..','..EEEEEEEE..','..EEEEEEEE..'],
+bottle:['..www.......','....w.......','....w.......','...LLLL.....','...LLLL.....','..LLLLLL....','..LLLLLL....','..LLWWLL....','..LLWWLL....','..LLLLLL....','..LLLLLL....'],
+suitcase:['.....GGGG.....','....GG..GG....','.GGGGGGGGGGGG.','.GGGGGGGGGGGG.','.GgGGGGGGGGgG.','.GgGGGGGGGGgG.','.GgGGGGGGGGgG.','.GGGGGGGGGGGG.','.GGGGGGGGGGGG.','..gg......gg..'],
+store:['.RRRRRRRRRRRR.','RWRWRWRWRWRWRW','RWRWRWRWRWRWRW','.wwwwwwwwwwww.','.wGGwwwwwwGGw.','.wGGwwwwwwGGw.','.wwwwwwwwwwww.','.wwwwwDDwwwww.','.wwwwwDDwwwww.','.wwwwwDDwwwww.','.wwwwwwwwwwww.'],
+coin100:['...GGGGGG...','..GGGGGGGG..','.GGKGGGGKGG.','.GGGKGGKGGG.','GGGGGKKGGGGG','GGGKKKKKKGGG','GGGGGKKGGGGG','GGGKKKKKKGGG','.GGGGKKGGGG.','.GGGGGGGGGG.','..GGGGGGGG..','...GGGGGG...'],
+onigiri:['.....WW.....','....WWWW....','...WWWWWW...','..WWWWWWWW..','..WWWWWWWW..','.WWWWWWWWWW.','.WWWWWWWWWW.','WWWWKKKKWWWW','WWWWKKKKWWWW','.WWWKKKKWWW.'],
+lantern:['...wwww...','....ww....','..RRRRRR..','.RRRRRRRR.','RRRRRRRRRR','RrRRRRRRrR','RRRRRRRRRR','RrRRRRRRrR','RRRRRRRRRR','.RRRRRRRR.','..RRRRRR..','....ww....','...wwww...'],
+pen:['..RRRR..','..RRRR..','..GGGG..','..GGGG..','..GGGG..','..GGGG..','..GGGG..','..GGGG..','..wwww..','...ww...','...KK...'],
+controller:['..MMMMMMMMMM..','.MMMMMMMMMMMM.','MMMWMMMMMMRMMM','MMWWWMMMMRMRMM','MMMWMMMMMMRMMM','.MMMMMMMMMMMM.','..MMM....MMM..'],
+kitkat:['.RRRR..RRRR.','.RRRR..RRRR.','.WWWW..WWWW.','.RRRR..RRRR.','.RRRR..RRRR.','.rrrr..rrrr.'],
+giftbox:['...RR..RR...','...RRRRRR...','GGGGGRRGGGGG','GGGGGRRGGGGG','RRRRRRRRRRRR','GGGGGRRGGGGG','GGGGGRRGGGGG','GGGGGRRGGGGG','gggggRRggggg'],
+tenugui:['LLLLLLLLLLLL','LWLLWLLWLLWL','LLLLLLLLLLLL','LLWLLWLLWLLW','LLLLLLLLLLLL','LWLLWLLWLLWL','LLLLLLLLLLLL','llllllllllll'],
+gacha:['...RRRRRR...','..RRRRRRRR..','.RRWWRRRRRR.','.RRRRRRRRRR.','.RRRRRRRRRR.','.WWWWWWWWWW.','.WWWWWWWWWW.','.WWWWWWWWWW.','..WWWWWWWW..','...WWWWWW...'],
+candy:['ww...EE...ww','.w..EEEE..w.','.wwEEEEEEww.','..EEEEEEEE..','..EEEEEEEE..','.wwEEEEEEww.','.w..EEEE..w.','ww...EE...ww'],
+building:['...MMMMMM...','...MGMMGM...','...MMMMMM...','...MGMMGM...','MMMMMMMMMMMM','MGMMGMMGMMGM','MMMMMMMMMMMM','MGMMGMMGMMGM','MMMMMMMMMMMM','MGMMGMMGMMGM','MMMMMMMMMMMM'],
+neon:['RRRRRRRR','RRWWWWRR','RRWWWWRR','RRRRRRRR','RRGGGGRR','RRGGGGRR','RRRRRRRR','RRWWWWRR','RRWWWWRR','RRRRRRRR'],
+panda:['.KK......KK.','KKKK....KKKK','.WWWWWWWWWW.','WWWWWWWWWWWW','WWKKWWWWKKWW','WWKKWWWWKKWW','WWWWWKKWWWWW','.WWWWWWWWWW.','..WWWWWWWW..'],
+orb:['...LLLLLL...','..LLLLLLLL..','.LLEEEEEELL.','.LEEEEEEEEL.','.LEWWEEEEEL.','.LEWWEEEEEL.','.LEEEEEEEEL.','.LEEEEEEEEL.','.LLEEEEEELL.','..LLLLLLLL..','...LLLLLL...'],
+coffee:['..w..w..w...','..w..w..w...','.WWWWWWWWW..','.WWWWWWWWWW.','.WWWWWWWWWW.','.WWWWWWWWW..','..WWWWWWW...','...wwwww....'],
+heart:['.RR..RR.','RRRRRRRR','RRRRRRRR','RRRRRRRR','.RRRRRR.','..RRRR..','...RR...'],
+invader:['..E.....E..','...E...E...','..EEEEEEE..','.EE.EEE.EE.','EEEEEEEEEEE','E.EEEEEEE.E','E.E.....E.E','...EE.EE...'],
+slime:['....LLLL....','...LLLLLL...','..LLLLLLLL..','.LLLLLLLLLL.','.LLWWLLWWLL.','.LLKKLLKKLL.','.LLLLKKLLLL.','..LLLLLLLL..','...LLLLLL...'],
+sword:['.....WW.....','.....WW.....','.....WW.....','.....WW.....','.....WW.....','.....WW.....','.....WW.....','..GGGGGGGG..','.....DD.....','.....DD.....','.....DD.....','....GGGG....'],
+potion:['...wwww...','....WW....','....WW....','...RRRR...','..RRRRRR..','.RRRRRRRR.','.RRRRRRRR.','.RRWWRRRR.','.RRRRRRRR.','..RRRRRR..','...RRRR...'],
+claw:['......WW......','......WW......','......WW......','....MMMMMM....','...MMMMMMMM...','..MM.MMMM.MM..','.MM..MMMM..MM.','.MM...MM...MM.','.MM........MM.','..M.RRRRRR.M..','...RRRRRRRR...','...RRWWRRRR...','...WWWWWWWW...','....WWWWWW....'],
+maneki:['.WW......WW.','.WWW....WWW.','..WWWWWWWW..','..WKWWWWKW..','..WWWKKWWW..','..WWWWWWWW..','..RRRRRRRR..','.WWWWWWWWWW.','.WWWGGGGWWW.','.WWWGGGGWWW.','..WWWWWWWW..','..ww....ww..'],
+star:['....G....','....G....','...GGG...','GGGGGGGGG','.GGGGGGG.','..GGGGG..','.GGGGGGG.','.GGG.GGG.','.GG...GG.'],
+coin:['...GGGG...','..GGGGGG..','.GGGGGGGG.','.GGGggGGG.','.GGGggGGG.','.GGGggGGG.','.GGGggGGG.','.GGGggGGG.','.GGGggGGG.','.GGGGGGGG.','..GGGGGG..','...GGGG...'],
+exclaim:['.GGGG.','.GGGG.','.GGGG.','.GGGG.','.GGGG.','..GG..','..GG..','......','..GG..','..GG..'],
+beer:['.WWWWWWWWW...','WWWWWWWWWWW..','.GGGGGGGGG...','.GGGGGGGGG.ww','.GGWGGGGGG..w','.GGGGGGGGG..w','.GGGGGGGGG.ww','.GGGGGGGGG...','.wwwwwwwww...'],
+ramen:['...w....w.....','...w....w.....','.WWWWWWWWWWWW.','RRRRRRRRRRRRRR','.RRRRRRRRRRRR.','.RRRRRWWRRRRR.','..RRRRRRRRRR..','...RRRRRRRR...','.....wwww.....'],
+sushi:['..RRRKKRRR..','.RRRRKKRRRR.','.RRRRKKRRRR.','..WWWKKWWW..','..WWWKKWWW..','..WWWKKWWW..']
+};
+// ---- tour cards（ツアーを追加するにはこの配列に1件足すだけ。urlが空だと "Link coming soon" 表示）----
+var TOURS=[
+ {title:"Akihabara Anime &amp; Gaming Tour",host:"Yuki — that&#39;s me!",desc:"Crane games, retro hunting, gacha runs and the deep-nerd side of Akiba, with the guy who wrote this guide.",icon:"claw",url:"https://animesenseijp.com",cta:"See my tours ▸",featured:true,badge:"Your guide"},
+ {title:"Local Izakaya Hopping Night",host:"Yoshi",desc:"Tiny lantern-lit bars, sizzling skewers and cold beer — the after-dark Tokyo that locals actually go to.",icon:"beer",url:""},
+ {title:"Yokohama Ramen Tour",host:"Akiko",desc:"Slurp through Yokohama&#39;s legendary ramen scene with a bowl-obsessed local. Come hungry.",icon:"ramen",url:"https://www.airbnb.com/experiences/5377090"},
+ {title:"Kanazawa Sushi Experience",host:"Seiji",desc:"Make (and eat) real sushi with a pro — the perfect stop if your trip goes beyond Tokyo.",icon:"sushi",url:"https://www.airbnb.com/experiences/4974890"}
+];
+(function(){
+  var g=document.getElementById('tourGrid');if(!g)return;
+  g.innerHTML=TOURS.map(function(t){
+    var link=/^https?:/.test(t.url)
+      ?'<a class="tour-link" href="'+t.url+'" target="_blank" rel="noopener">'+(t.cta||'View on Airbnb ▸')+'</a>'
+      :'<span class="tour-link soon">Link coming soon</span>';
+    return '<article class="tour-card'+(t.featured?' featured':'')+'">'
+      +'<div class="tour-thumb">'+(t.badge?'<span class="badge">'+t.badge+'</span>':'')
+      +'<span class="px" data-px="'+t.icon+'" data-s="4.5" aria-hidden="true"></span></div>'
+      +'<div class="tour-body"><h3>'+t.title+'</h3><p class="tour-host">Hosted by '+t.host+'</p><p>'+t.desc+'</p>'+link+'</div></article>';
+  }).join('');
+})();
+
+PAL.l='#3F6BC4';
+(function(){
+  document.querySelectorAll('.px[data-px]').forEach(function(el){
+    var rows=PX[el.getAttribute('data-px')];if(!rows)return;
+    var s=parseFloat(el.getAttribute('data-s')||'3');
+    var w=rows[0].length,h=rows.length,out='';
+    for(var y=0;y<h;y++){var x=0;while(x<w){var c=rows[y][x];
+      if(c!=='.'&&PAL[c]){var x2=x;while(x2<w&&rows[y][x2]===c)x2++;
+        out+='<rect x="'+x+'" y="'+y+'" width="'+(x2-x)+'" height="1" fill="'+PAL[c]+'"/>';x=x2;}
+      else x++;}}
+    el.innerHTML='<svg width="'+(w*s)+'" height="'+(h*s)+'" viewBox="0 0 '+w+' '+h+'" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">'+out+'</svg>';
+  });
+})();
+
+(function(){
+  // ---- checklist persistence + XP ----
+  var KEY='jfq-checklist-v1';
+  var boxes=Array.prototype.slice.call(document.querySelectorAll('#checkList input[type=checkbox]'));
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  boxes.forEach(function(b){ b.checked=!!saved[b.id]; b.addEventListener('change',update); });
+
+  var LEVELS=[[0,'Lv.1 Tourist'],[4,'Lv.2 Traveler'],[7,'Lv.3 Adventurer'],[10,'Lv.MAX Japan-Ready!']];
+  function update(){
+    var state={},done=0;
+    boxes.forEach(function(b){ state[b.id]=b.checked; if(b.checked)done++; });
+    try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
+    document.getElementById('xpFill').style.width=(done/boxes.length*100)+'%';
+    document.getElementById('xpCount').textContent=done+' / '+boxes.length+' complete';
+    var lv=LEVELS[0][1];
+    LEVELS.forEach(function(l){ if(done>=l[0]) lv=l[1]; });
+    document.getElementById('xpLevel').textContent=lv;
+  }
+  update();
+
+  // ---- scrollspy nav ----
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections=links.map(function(l){return document.querySelector(l.getAttribute('href'))});
+  function spy(){
+    var pos=window.scrollY+120, current=-1;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) current=i; });
+    links.forEach(function(l,i){ l.classList.toggle('active',i===current); });
+  }
+  window.addEventListener('scroll',spy,{passive:true});
+  spy();
+})();
+</script>
+</body>
+</html>
