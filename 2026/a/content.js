@@ -93,10 +93,10 @@ window.C = {
     cap2: "Jul 2026, at a café",
     statsT: "2026 in numbers",
     stats: [
-      { n: "186", u: "", t: "travelers chose my tours" },
-      { n: "86", u: "", t: "tour bookings" },
-      { n: "58", u: "", t: "new reviews" },
-      { n: "13", u: "", t: "podcasts on air" }
+      { n: "186", u: "", k: "travelers", t: "travelers chose my tours" },
+      { n: "86", u: "", k: "bookings", t: "tour bookings" },
+      { n: "58", u: "", k: "reviews", t: "new reviews" },
+      { n: "13", u: "", k: "podcasts", t: "podcasts on air" }
     ],
     statsNote: "Tour figures come from Viator's 2026 year-in-review and leave out other sites such as Airbnb.",
     tlT: "My year, month by month",
