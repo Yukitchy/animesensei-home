@@ -1,7 +1,7 @@
 /* AIコンサルの画面。前とあとをくらべる線と、相談のフォーム */
 (function(){
 /* 相談の送り先＝ホームページの問い合わせフォームと同じ。確認用のページでは SEND を立てないので送らない */
-var F={url:"https://docs.google.com/forms/d/e/1FAIpQLSfr0s49jFoIzdrRj3cBBUh7cGpXWibnqk8YEKs80eaeP8xfEg/formResponse",n:"entry.1971436455",e:"entry.1144500166",m:"entry.484302302"},HOME={ja:"https://home.yuukipodcast.com/#contact",en:"https://home.yuukipodcast.com/en/#work"},KEY="y26ask";
+var F={url:"https://docs.google.com/forms/d/e/1FAIpQLSfr0s49jFoIzdrRj3cBBUh7cGpXWibnqk8YEKs80eaeP8xfEg/formResponse",n:"entry.1179909252",e:"entry.539552310",m:"entry.1534618206"},HOME={ja:"https://home.yuukipodcast.com/#contact",en:"https://home.yuukipodcast.com/en/#work"},KEY="y26ask";
 var K=["book","msg","photo","rev"],D={
 ja:{k:"AIコンサル",h:"仕事のめんどうを軽くする、AIの手伝い",now:"いま",aft:"手伝ったあと",smp:"画面は見本です",cta:"相談してみる",soft:"「こんなこともできる？」だけでも大丈夫です。",use:"ユウキの仕事で使用中",line:"前とあとをくらべる線",
  it:{book:["予約","予約をまとめる","どこから入っても1つの一覧に並び、時間の重なりも先に分かります。"],msg:["連絡","返事を下書きする","短い返事とていねいな返事を用意。選んで送るのは本人です。"],photo:["写真","写真を渡す","お礼と写真が、1つのページにまとまって届きます。"],rev:["口コミ","口コミに返事する","新しい口コミと返事の下書きが、朝には並んでいます。"]},
