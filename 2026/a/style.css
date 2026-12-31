@@ -21,7 +21,7 @@ img{display:block;max-width:100%}button{font:inherit;color:inherit;border:0;back
 #hero::before{content:"";position:absolute;inset:0 0 auto;height:100px;background:linear-gradient(180deg,rgba(10,14,26,.45),rgba(10,14,26,0))}
 .rd{position:relative;padding:0 22px}.yr{display:block;font:400 min(150px,21cqh)/1 Anton,Impact,sans-serif;letter-spacing:-.01em;height:.92em;margin:-.62em 0 0 -4px}
 #hero h1{font-size:min(25px,6.4cqw);line-height:1.38;margin-top:12px;white-space:nowrap}.gap{height:60px}
-.pk{display:block;position:relative;width:calc(100% + 44px);margin:0 -22px -1px;text-align:left;background:#fff;color:var(--ink);border-radius:26px 26px 0 0;padding:18px 22px 0;height:calc(122px + var(--sab));overflow:hidden;box-shadow:0 -6px 18px rgba(80,0,0,.28)}.pk b{display:block;font-weight:900;font-size:17px;line-height:1.3}.pk span{display:flex;justify-content:space-between;margin-top:4px}.pk i{font:400 54px/1.1 Anton,sans-serif;color:var(--r)}.pk small{font:900 13px/1 "Zen Kaku Gothic New",sans-serif;margin-left:2px;color:var(--ink);vertical-align:26px}
+.pk{display:block;position:relative;width:calc(100% + 44px);margin:0 -22px -1px;text-align:left;background:#fff;color:var(--ink);border-radius:26px 26px 0 0;padding:18px 22px 0;height:calc(122px + var(--sab));overflow:hidden;box-shadow:0 -6px 18px rgba(80,0,0,.28)}.pk b{display:block;font-weight:900;font-size:17px;line-height:1.3}.pk span{display:flex;justify-content:space-between;margin-top:4px}.pk i{font:400 min(54px,13.8cqw)/1.1 Anton,sans-serif;color:var(--r)}.pk small{font:900 13px/1 "Zen Kaku Gothic New",sans-serif;margin-left:2px;color:var(--ink);vertical-align:26px}
 /* トップの道。あいさつの下から、数字の間を通って画面の下へ抜ける。4回で止まり、送り始めたら消える */
 .rail{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;transition:opacity .35s}.rail path{fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.rail .w{stroke:#fff}.rail .q{stroke:var(--k);stroke-width:5}.rail .n{fill:#fff;stroke:var(--k);stroke-width:5;offset-rotate:0deg}.rail .o{fill:#fff}
 .run .w,.run .q{stroke-dasharray:1 2;animation:draw1 3.6s .6s 4 both}.run .q{animation-name:draw2}.run .n{animation:walk 3.6s .6s 4 both}.gone .rail{opacity:0}
@@ -36,7 +36,8 @@ img{display:block;max-width:100%}button{font:inherit;color:inherit;border:0;back
 /* 仕事 */
 .wim{width:100%;height:14.5cqh;object-fit:cover;object-position:50% 32%;margin-bottom:16px}.wk{display:grid;gap:12px;margin-top:16px}.wk h3{font-size:17px;border-left:7px solid var(--r);padding-left:10px;line-height:1.3}.wk p{font-size:14px;line-height:1.65;margin-top:4px}.wk .lk{margin-top:8px}
 /* 番組 */
-.sh{display:grid;grid-template-columns:repeat(4,1fr);margin:18px -24px 0}.sh a{display:block}.sh img{width:100%;aspect-ratio:1;object-fit:cover}.more{margin-top:18px}
+.rn{display:flex;gap:32px;margin-top:12px;border-top:3px solid #fff;padding-top:8px}.rn b{display:block;font:400 min(64px,16cqw)/1.1 Anton,sans-serif;white-space:nowrap}.rn span{display:block;font-size:13px;line-height:1.4;font-weight:700;margin-top:2px}#shows .nt{margin-top:8px}#shows .ld{margin-top:14px}
+.sh{display:grid;grid-template-columns:repeat(5,1fr);margin:12px -24px 0}.sh a{display:block}.sh img{width:100%;aspect-ratio:1;object-fit:cover}.more{margin-top:18px}
 /* 2027年 */
 .nx{margin-top:16px}.nx li{border-top:3px solid #fff;padding:16px 0 20px}.nx h3{font-size:25px}.nx p{margin-top:3px}
 /* 横にめくる棚 */
@@ -73,7 +74,7 @@ img{display:block;max-width:100%}button{font:inherit;color:inherit;border:0;back
 /* 低い画面 */
 /* 英語は言葉が長いので、数字の下に置く */
 html[lang=en] .pk{height:calc(146px + var(--sab))}html[lang=en] .pk i{display:flex;flex-direction:column;align-items:flex-start}html[lang=en] .pk small{margin:1px 0 0;line-height:16px}
-@container (max-height:620px){.top{flex-basis:31cqh}.top.wh{flex-basis:34cqh}.in{padding-top:calc(56px + var(--sat))}.in>h2{font-size:26px}.mo{font-size:60px}.tx h2{font-size:22px}.wim{display:none}.gap{height:46px}.pk{height:calc(108px + var(--sab));padding-top:14px}.pk i{font-size:48px}html[lang=en] .pk{height:calc(129px + var(--sab))}.nx h3{font-size:22px}.nx li{padding:11px 0 14px}.sh{margin-top:12px;grid-template-columns:repeat(5,1fr)}.more{margin-top:14px}.wk{gap:8px;margin-top:10px}.rl{margin-top:10px}}
+@container (max-height:620px){.top{flex-basis:31cqh}.top.wh{flex-basis:34cqh}.in{padding-top:calc(56px + var(--sat))}.in>h2{font-size:26px}.mo{font-size:60px}.tx h2{font-size:22px}.wim{display:none}#shows .ld{display:none}#shows .nt{margin-top:5px;line-height:1.5}.rn{margin-top:8px}.gap{height:46px}.pk{height:calc(108px + var(--sab));padding-top:14px}.pk i{font-size:min(48px,13.8cqw)}html[lang=en] .pk{height:calc(129px + var(--sab))}.nx h3{font-size:22px}.nx li{padding:11px 0 14px}.sh{margin-top:12px;grid-template-columns:repeat(5,1fr)}.more{margin-top:14px}.wk{gap:8px;margin-top:10px}.rl{margin-top:10px}}
 @container (max-height:500px) and (min-width:600px){.sh{grid-template-columns:repeat(7,1fr)}}
 @container (max-height:620px){#ai h2{font-size:23px}#ai .kk{margin-bottom:4px}#ai .sf{display:none}.tb{margin:8px 0}.cx{min-height:80px;margin:8px 0}.cmp{height:clamp(190px,calc(100cqh - 352px),240px)}}
 /* パソコン・横向きの広い画面 */
@@ -85,7 +86,7 @@ html[lang=en] .pk{height:calc(146px + var(--sab))}html[lang=en] .pk i{display:fl
  .st{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px}.st li{display:block;padding:18px 0}.st b{font-size:min(130px,10cqw)}.st span{display:block;font-size:17px;margin-top:10px}.nt{font-size:14px;margin-top:22px}
  .ev,#end{display:grid;grid-template-columns:54cqw 1fr;align-items:stretch}.top,.top.wh{height:100cqh}.top::after{display:none}.top.wh img{padding:50px 40px;object-position:50% 50%}.top.bk img{object-fit:contain;padding-left:40px}.tx{align-self:center;padding:70px 70px 50px 56px;max-width:660px}.mo{font-size:130px}.tx h2{font-size:34px;margin-top:14px}.tx p{margin-top:14px}.tx>.lk{margin-top:24px}#end .tx h2{font-size:54px}
  #work .in{display:grid;grid-template-columns:1fr 1.25fr;grid-template-rows:auto 1fr;gap:0 56px;align-content:center;max-width:1240px}.wim{grid-row:1/3;height:min(620px,68cqh);margin:0;align-self:center}#work h2{align-self:end}.wk{gap:20px;margin-top:24px;align-self:start}.wk h3{font-size:20px}.wk p{font-size:16px}
- .sh{grid-template-columns:repeat(7,1fr);margin:34px 0 0;gap:12px}.sh a{transition:transform .2s var(--e)}.sh a:hover{transform:translateY(-5px)}
+ .rn{gap:70px;margin-top:20px;padding-top:12px}.rn b{font-size:84px}.rn span{font-size:16px}#shows .ld{margin-top:20px}.sh{grid-template-columns:repeat(7,1fr);margin:14px 0 0;gap:12px}.sh a{transition:transform .2s var(--e)}.sh a:hover{transform:translateY(-5px)}
  .nx{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}.nx li{padding:22px 0}.nx h3{font-size:28px}.nx p{margin-top:10px}
  .rl{--w:min(330px,max(220px,calc((100cqh - 430px)*.75)));--g:22px;margin:26px -60px 0}.ra{width:56px;height:56px}.ra.l{left:calc(50% - var(--w)/2 - 39px)}.ra.r{right:calc(50% - var(--w)/2 - 39px)}#apps .in{max-width:none;padding-left:60px;padding-right:60px}#apps h2,#apps .ld{text-align:center}.rc h3{font-size:23px}.rc p{font-size:16px}
  #ai .in{display:grid;grid-template-columns:1fr 1.25fr;grid-template-rows:auto auto auto auto auto;gap:0 60px;align-content:center;max-width:1240px;padding:90px 60px 60px}#ai .in>*{grid-column:1}#ai .in>.cmp{grid-column:2;grid-row:1/7;height:min(560px,68cqh);align-self:center}#ai h2{font-size:44px}#ai .kk{font-size:18px;margin:0 0 10px}.tb{margin:26px 0 0}html[lang] .tb button{font-size:15px;line-height:44px}.cx{margin:22px 0;min-height:104px}.cx p{font-size:18px}.use,.sf{font-size:14px}.pgx{width:min(410px,74%);font-size:16px;padding:18px 22px}.mb{font-size:19px}.win p,.dr,.gb,.rq p{font-size:16px}.bb{font-size:17px}.m-msg.bf{padding:0 70px;gap:22px}.ph{width:min(330px,60%);padding:0}.ph .big{height:190px}.lb{font-size:15px;line-height:30px}.sh1{align-items:center}.sh1 form{border-radius:24px}
@@ -102,3 +103,4 @@ html[lang=en] .pk{height:calc(146px + var(--sab))}html[lang=en] .pk i{display:fl
 /* 縦の指はページめくり、横の指だけ目もり */
 #trip .ts{height:62px;touch-action:pan-y;cursor:ew-resize;border-radius:12px}
 #trip .sb{position:absolute;visibility:hidden;padding-bottom:var(--sab,0px)}
+#end .tx p>b{white-space:nowrap}

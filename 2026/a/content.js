@@ -1,9 +1,9 @@
 /* ページの文面（日本語・英語）と、言語切り替えのしくみ */
 window.C = {
   ja: {
-    doc: "2026年の近況報告｜市原ユウキ",
+    doc: "2026年の近況報告｜ユウキ@アニメ先生",
     desc: "今年もお世話になりました。ツアー、ラジオ、旅と街歩き、作った道具まで、ユウキの2026年を1ページにまとめました。",
-    who: "AnimeSensei ・ 市原ユウキ",
+    who: "ユウキ@アニメ先生",
     title: "2026年の<br>ユウキは、<br>こんな一年でした。",
     titleHero: "2026年のユウキは、<br>こんな一年でした。",
     hi: "今年もお世話になりました。<br>来年もよろしくお願いします！",
@@ -12,15 +12,15 @@ window.C = {
     cap2: "2026.7 カフェで",
     statsT: "数字で見る2026年",
     stats: [
-      { n: "186", u: "人", t: "ツアーを選んでくれた旅行者" },
-      { n: "86", u: "件", t: "ツアーの予約" },
-      { n: "58", u: "件", t: "新しくもらった口コミ" },
+      { n: "314", u: "人", t: "ツアーで案内したゲスト" },
+      { n: "111", u: "組", t: "案内したツアー" },
+      { n: "99", u: "件", t: "新しくもらった口コミ" },
       { n: "13", u: "番組", t: "配信中のポッドキャスト" }
     ],
-    statsNote: "ツアーの数字はViatorの「2026年のふり返り」から。Airbnbなど、ほかのサイトの分は入っていません。",
+    statsNote: "ツアーは、予約サイト、直接の予約、ほかの会社からの依頼を合わせた数。口コミは、予約サイトとGoogleの合計です。",
     tlT: "2026年のできごと",
     tl: [
-      { cat: "tour", m: "5月", t: "ツアーがいちばん忙しかった月", d: "いちばん多かったのは、一人ひとりに合わせて回るプライベートの秋葉原ツアー（Viatorだけで51件）。予約してくれた人には、当日のルートをまとめたページを作って送っています。", quote: "We had the BEST day with Yuuki!!", quoteSrc: "お客さんの口コミより", img: "img/route.jpg", alt: "ゲストに送っているルートページの見本", link: "ツアーのページ", url: "https://animesenseijp.com/tours/" },
+      { cat: "tour", m: "3月", t: "ツアーがいちばん忙しかった月", d: "3月だけで20組を案内しました。予約してくれた人には、当日のルートをまとめたページを作って送っています（写真は10月の見本）。", quote: "We had the BEST day with Yuuki!!", quoteSrc: "お客さんの口コミより", img: "img/route.jpg", alt: "ゲストに送っているルートページの見本", link: "ツアーのページ", url: "https://animesenseijp.com/tours/" },
       { cat: "radio", m: "6月", t: "Airbnbのイベントでラジオを公開収録", d: "Airbnb主催のホストイベント「Airbnb Unite」で、「みんらじ」と「体験ツアーガイドラジオ」を公開収録しました。全国のホストさんをゲストに迎えて、会場で話しました。", img: "img/t-unite-shows.jpg", alt: "みんらじと体験ツアーガイドラジオのカバー", link: "イベントのページ", url: "https://airbnb-unite-20260630.splashthat.com" },
       { cat: "travel", m: "7月", t: "マレーシア・クアラルンプールへ", d: "ペトロナスツインタワーやバトゥ洞窟をめぐりました。", img: "img/t-kl.jpg", alt: "展望台の窓からペトロナスツインタワーを指さすユウキ" },
       { cat: "media", m: "9月", t: "Business Insider Japanに取材してもらいました", d: "記者さんと秋葉原を歩きながら取材を受けて、9月30日に記事になりました。あちこち飛んだ僕の話が、一本の筋の通った記事になっていて驚きました。", img: "img/t-bi-photo.jpg", alt: "Business Insider Japanの記事の冒頭", link: "記事を読む", url: "https://www.businessinsider.jp/article/2609-otaku-tour-guide-akihabara/" },
@@ -49,6 +49,12 @@ window.C = {
       ["愛の猫パンチ", "033SdHMot0yrMpyGbboAYc", "img/pc-033SdHMo.jpg"]
     ],
     showsT: "配信中の番組",
+    // 2026年に新しい回を出した12番組の合計（番組紹介の1本は入れない）。表は radio-2026-suuji.md
+    radio: [
+      { n: "207", t: "本を配信" },
+      { n: "6,354", t: "分おしゃべり（約106時間）" }
+    ],
+    radioNote: "2026年に新しい回を出した12番組の合計です。",
     showsL: "タップすると、番組のページが開きます。",
     listen: "Spotifyで聴く",
     listen2: "LISTENで聴く",
@@ -75,16 +81,16 @@ window.C = {
     ],
     endMsg: "良いお年を。",
     endSub: "秋葉原に来ることがあれば、ぜひ声をかけてください。いいお店、案内します。",
-    sign: "市原ユウキ",
+    sign: "ユウキ@アニメ先生",
     site: "AnimeSenseiのサイト",
     prof: "プロフィール",
     profUrl: "https://animesenseijp.com/sensei/ja/",
     foot: "2026年12月"
   },
   en: {
-    doc: "My 2026 in review | Yuuki Ichihara",
+    doc: "My 2026 in review | Yuuki Anime Sensei",
     desc: "Thank you for a great 2026. Tours, podcasts, trips and the little tools I built, all on one page.",
-    who: "AnimeSensei · Yuuki Ichihara",
+    who: "Yuuki Anime Sensei",
     title: "Here's<br>how my 2026<br>went.",
     titleHero: "Here's how<br>my 2026 went.",
     hi: "Thank you for a great 2026.<br>See you in 2027!",
@@ -93,15 +99,15 @@ window.C = {
     cap2: "Jul 2026, at a café",
     statsT: "2026 in numbers",
     stats: [
-      { n: "186", u: "", k: "travelers", t: "travelers chose my tours" },
-      { n: "86", u: "", k: "bookings", t: "tour bookings" },
-      { n: "58", u: "", k: "reviews", t: "new reviews" },
+      { n: "314", u: "", k: "travelers", t: "travelers joined my tours" },
+      { n: "111", u: "", k: "groups", t: "tour groups I guided" },
+      { n: "99", u: "", k: "reviews", t: "new reviews" },
       { n: "13", u: "", k: "podcasts", t: "podcasts on air" }
     ],
-    statsNote: "Tour figures come from Viator's 2026 year-in-review and leave out other sites such as Airbnb.",
+    statsNote: "Tours include booking sites, direct bookings and requests from partner companies. Reviews are from booking sites and Google.",
     tlT: "My year, month by month",
     tl: [
-      { cat: "tour", m: "May", t: "My busiest tour month", d: "My most booked tour was the private, tailor-made Akihabara tour (51 bookings on Viator alone). Everyone who books gets a page I make with the day's route.", quote: "We had the BEST day with Yuuki!!", quoteSrc: "From a guest review", img: "img/route.jpg", alt: "Sample of the route page sent to guests", link: "See the tours", url: "https://animesenseijp.com/tours/" },
+      { cat: "tour", m: "Mar", t: "My busiest tour month", d: "I guided 20 groups in March alone. Everyone who books gets a page I make with the day's route (pictured: a sample from October).", quote: "We had the BEST day with Yuuki!!", quoteSrc: "From a guest review", img: "img/route.jpg", alt: "Sample of the route page sent to guests", link: "See the tours", url: "https://animesenseijp.com/tours/" },
       { cat: "radio", m: "Jun", t: "Live podcast recording at an Airbnb event", d: "At Airbnb Unite, a host event run by Airbnb, we recorded Minraji and the Experience Tour Guide Radio live, with hosts from around Japan as guests.", img: "img/t-unite-shows.jpg", alt: "Covers of the two shows we recorded", link: "Event page", url: "https://airbnb-unite-20260630.splashthat.com" },
       { cat: "travel", m: "Jul", t: "Off to Kuala Lumpur, Malaysia", d: "Petronas Twin Towers, Batu Caves and more.", img: "img/t-kl.jpg", alt: "Yuuki pointing at the Petronas Twin Towers from the observation deck" },
       { cat: "media", m: "Sep", t: "Business Insider Japan wrote about me", d: "A reporter walked Akihabara with me for an interview, and the article came out on September 30. My scattered stories turned into one clear piece, which amazed me.", img: "img/t-bi-photo.jpg", alt: "The top of the Business Insider Japan article", link: "Read it (Japanese)", url: "https://www.businessinsider.jp/article/2609-otaku-tour-guide-akihabara/" },
@@ -130,6 +136,11 @@ window.C = {
       ["Ai no Neko Punch", "033SdHMot0yrMpyGbboAYc", "img/pc-033SdHMo.jpg"]
     ],
     showsT: "Shows on air",
+    radio: [
+      { n: "207", t: "new episodes" },
+      { n: "6,354", t: "minutes (about 106 hours)" }
+    ],
+    radioNote: "Totals for the 12 shows with new episodes in 2026.",
     showsL: "Tap a show to open its page.",
     listen: "Listen on Spotify",
     listen2: "Listen on LISTEN",
@@ -156,7 +167,7 @@ window.C = {
     ],
     endMsg: "Have a great New Year!",
     endSub: "If you're ever in Akihabara, let me know. I'll show you some great spots.",
-    sign: "Yuuki Ichihara",
+    sign: "Yuuki Anime Sensei",
     site: "AnimeSensei website",
     prof: "My profile",
     profUrl: "https://animesenseijp.com/sensei/",
